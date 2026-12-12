@@ -4,7 +4,7 @@ use rand::Rng;
 pub fn generate<R: Rng>(grid: &mut Grid, rng: &mut R, start: Point, goal: Point) {
     grid.clear();
 
-    let count = rng.random_range(10..25);
+    let count = rng.random_range(40..60);
 
     for _ in 0..count {
         let w = rng.random_range(2..8);
